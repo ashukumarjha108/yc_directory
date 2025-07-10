@@ -1,0 +1,31 @@
+.ping-container {
+  position: relative;
+  display: inline-flex;
+  height: 12px;
+  width: 12px;
+}
+
+.ping-outer {
+  animation: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+  background-color: #f43f5e; /* pink */
+  opacity: 0.75;
+  border-radius: 9999px;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+}
+
+.ping-inner {
+  background-color: #be123c; /* darker pink */
+  border-radius: 9999px;
+  height: 12px;
+  width: 12px;
+  position: relative;
+}
+
+@keyframes ping {
+  75%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}

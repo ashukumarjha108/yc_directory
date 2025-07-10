@@ -1,0 +1,27 @@
+.view-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  background-color: #ffe8f0;
+}
+
+.ping-wrapper {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+}
+
+.view-text {
+  font-size: 14px;
+  color: #000;
+  font-weight: 500;
+}
+
+.view-count {
+  font-weight: 700;
+}

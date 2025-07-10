@@ -10,23 +10,47 @@
   },
   "packageManager": "npm@10.5.2",
   "overrides": {
-    "react": "18.3.1",
-    "react-dom": "18.3.1"
-  },
-  "dependencies": {
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "next": "15.3.2"
+    "next": "$next"
+  },
+  "dependencies": {
+    "@opentelemetry/semantic-conventions": "^1.33.1",
+    "@radix-ui/react-avatar": "^1.1.10",
+    "@radix-ui/react-icons": "^1.3.2",
+    "@radix-ui/react-toast": "^1.2.13",
+    "@sanity/image-url": "^1.1.0",
+    "@sanity/vision": "^3.88.3",
+    "@sentry/nextjs": "^9.28.1",
+    "@uiw/react-md-editor": "^4.0.7",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.0.1",
+    "easymde": "^2.20.0",
+    "lucid": "^0.0.1",
+    "lucide-react": "^0.511.0",
+    "markdown-it": "^14.1.0",
+    "next": "15.3.2",
+    "next-auth": "^5.0.0-beta.19",
+    "next-sanity": "^9.11.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sanity": "^3.89.0",
+    "styled-components": "^6.1.18",
+    "tailwind-merge": "^3.3.0",
+    "tailwindcss-typography": "^3.1.0"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
+    "@types/markdown-it": "^14.1.2",
     "@types/node": "^20",
-    "@types/react": "^19",
+    "@types/react": "^19.1.8",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
     "eslint": "^9",
     "eslint-config-next": "15.3.2",
-    "@eslint/eslintrc": "^3"
+    "lightningcss": "^1.30.1",
+    "tsx": "^4.20.3",
+    "tw-animate-css": "^1.3.0",
+    "typescript": "^5"
   }
 }
